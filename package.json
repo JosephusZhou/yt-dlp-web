@@ -1,0 +1,11 @@
+{
+  "name": "video-link-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple Node server + static page to input video links",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  }
+}
